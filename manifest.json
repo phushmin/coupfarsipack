@@ -1,0 +1,23 @@
+{
+  "id": "coup-farsi-pack",
+  "name": "کودتا",
+  "version": "1.0.0",
+  "assets": {
+    "brand.banner": "brand/coup-wordmark.webp",
+    "backgrounds.table": "table.webp",
+    "cards.back": "cards/back.webp",
+    "cards.back_focus": "cards/back.webp",
+    "cards.Duke": "cards/duke.webp",
+    "cards.Assassin": "cards/assassin.webp",
+    "cards.Captain": "cards/captain.webp",
+    "cards.Ambassador": "cards/ambassador.webp",
+    "cards.Contessa": "cards/contessa.webp",
+    "cards.Inquisitor": "cards/inquisitor.webp",
+    "cards.Duke_focus": "cards/duke.webp",
+    "cards.Assassin_focus": "cards/assassin.webp",
+    "cards.Captain_focus": "cards/captain.webp",
+    "cards.Ambassador_focus": "cards/ambassador.webp",
+    "cards.Contessa_focus": "cards/contessa.webp",
+    "cards.Inquisitor_focus": "cards/inquisitor.webp"
+  }
+}
